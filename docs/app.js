@@ -42,6 +42,24 @@ const MAIN_RESULTS = {
     { ds: "GQA*", cfg: "DVP-Seq (ε = 0.02)", acc: 61.10, dacc: -1.3, avgl: 19.89, flops: 34.73, dram: 33.38, ms: 140.29, spd: "1.42× / 1.48×", lmp: 2.52 },
     { ds: "GQA*", cfg: "DVP-Jump (ε = 0.02)", acc: 62.00, dacc: -0.4, avgl: 20.21, flops: 33.71, dram: 32.57, ms: 141.00, spd: "1.41× / 1.47×", lmp: 2.48, kind: "highlight" },
     { ds: "GQA*", cfg: "DVP-Seq (ε = 0.05)", acc: 58.40, dacc: -4.0, avgl: 18.00, flops: 40.62, dram: 39.19, ms: 129.27, spd: "1.54× / 1.63×", lmp: 2.52 }
+  ],
+  qwen35: [
+    { ds: "POPE", cfg: "Full Baseline (L31)", acc: 89.70, dacc: null, avgl: 31.00, flops: 0.00, dram: 0.00, ms: 377.05, spd: "1.00× / 1.00×", lmp: 2.00, kind: "baseline" },
+    { ds: "POPE", cfg: "DVP-Seq (v5, ε = 0.02)", acc: 88.90, dacc: -0.8, avgl: 21.99, flops: 28.16, dram: 24.35, ms: 282.93, spd: "1.33× / 1.40×", lmp: 2.00 },
+    { ds: "POPE", cfg: "DVP-Tuned (gd_au00, ε = 0.01)", acc: 89.70, dacc: 0.0, avgl: 21.64, flops: 29.24, dram: 25.21, ms: 285.56, spd: "1.32× / 1.39×", lmp: 2.00 },
+    { ds: "POPE", cfg: "DVP-Tuned (gd_au00, ε = 0.02)", acc: 90.20, dacc: +0.5, avgl: 19.60, flops: 35.62, dram: 30.81, ms: 263.39, spd: "1.43× / 1.53×", lmp: 2.00, kind: "highlight" },
+
+    { ds: "MMBench*", cfg: "Full Baseline (L31)", acc: 88.40, dacc: null, avgl: 31.00, flops: 0.00, dram: 0.00, ms: 379.09, spd: "1.00× / 1.00×", lmp: 2.48, kind: "baseline", divider: true },
+    { ds: "MMBench*", cfg: "DVP-Seq (v5, ε = 0.005)", acc: 87.00, dacc: -1.4, avgl: 24.81, flops: 19.34, dram: 16.65, ms: 320.34, spd: "1.18× / 1.20×", lmp: 2.48 },
+    { ds: "MMBench*", cfg: "DVP-Seq (v5, ε = 0.02)", acc: 84.20, dacc: -4.2, avgl: 23.74, flops: 22.70, dram: 19.59, ms: 294.01, spd: "1.29× / 1.32×", lmp: 2.45 },
+    { ds: "MMBench*", cfg: "DVP-Tuned (go_au75, ε = 0.005)", acc: 88.00, dacc: -0.4, avgl: 25.68, flops: 16.62, dram: 14.35, ms: 330.67, spd: "1.15× / 1.16×", lmp: 2.51, kind: "highlight" },
+    { ds: "MMBench*", cfg: "DVP-Tuned (go_au75, ε = 0.01)", acc: 86.30, dacc: -2.1, avgl: 23.91, flops: 22.16, dram: 19.12, ms: 298.49, spd: "1.27× / 1.30×", lmp: 2.45 },
+
+    { ds: "GQA*", cfg: "Full Baseline (L31)", acc: 62.60, dacc: null, avgl: 31.00, flops: 0.00, dram: 0.00, ms: 388.08, spd: "1.00× / 1.00×", lmp: 2.26, kind: "baseline", divider: true },
+    { ds: "GQA*", cfg: "DVP-Seq (v5, ε = 0.005)", acc: 61.20, dacc: -1.4, avgl: 27.32, flops: 11.51, dram: 9.76, ms: 360.21, spd: "1.08× / 1.09×", lmp: 2.26 },
+    { ds: "GQA*", cfg: "DVP-Seq (v5, ε = 0.02)", acc: 58.50, dacc: -4.1, avgl: 23.80, flops: 22.49, dram: 19.28, ms: 322.24, spd: "1.20× / 1.24×", lmp: 2.24 },
+    { ds: "GQA*", cfg: "DVP-Tuned (go_au75, ε = 0.005)", acc: 61.60, dacc: -1.0, avgl: 27.92, flops: 9.64, dram: 8.20, ms: 376.93, spd: "1.03× / 1.03×", lmp: 2.26, kind: "highlight" },
+    { ds: "GQA*", cfg: "DVP-Tuned (go_au75, ε = 0.01)", acc: 60.70, dacc: -1.9, avgl: 25.76, flops: 16.37, dram: 14.02, ms: 342.98, spd: "1.13× / 1.15×", lmp: 2.26 }
   ]
 };
 
